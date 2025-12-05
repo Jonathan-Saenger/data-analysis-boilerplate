@@ -1,0 +1,18 @@
+# ========================================
+# Data Analysis Boilerplate - .gitignore
+# ========================================
+
+# Python Virtual Environment
+.venv/
+
+# Front-end Build Folders
+node_modules/
+dist/
+build/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Quarto Generated Files
+_freeze/
+_site/

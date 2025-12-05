@@ -1,0 +1,14 @@
+# Data Analysis Libraries
+pandas
+numpy
+
+# Jupyter Notebook
+jupyter
+
+# Visualization Libraries
+plotly-express
+matplotlib
+seaborn
+
+# Reporting
+quarto
